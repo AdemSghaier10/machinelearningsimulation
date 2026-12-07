@@ -1,0 +1,18 @@
+SIMULATION — SYSTÈME INTELLIGENT DE DÉPISTAGE
+=============================================
+
+Cabinet_depistage.html
+    Double-cliquer : la simulation s'ouvre dans le navigateur, sans installation ni internet.
+    - Vue « Cabinet 2D » : chaque patient passe par le généraliste, le modèle ANN de son
+      motif, le poste de tri (agent DQN), puis le spécialiste, la salle d'attente ou la sortie.
+    - Vue « Schéma » : le même parcours sur le schéma de l'architecture.
+    - Vitesse ×0,5 à ×10, pause, patient suivant, choix de la stratégie (DQN, règle fixe,
+      premier arrivé), comparaison des trois stratégies sur 60 jours.
+
+apercu_simulation.png
+    Capture d'écran de la simulation.
+
+application_streamlit/   (version Python, optionnelle)
+    Dans un terminal, dans ce dossier :
+        py -m pip install -r requirements.txt
+        py -m streamlit run app.py

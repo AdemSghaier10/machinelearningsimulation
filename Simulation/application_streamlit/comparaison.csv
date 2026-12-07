@@ -1,0 +1,4 @@
+Stratégie,Malades trouvés pour 100 consultations,% des malades détectés,Malades renvoyés,Places gaspillées,Mauvaises orientations,Attente moyenne des malades (jours)
+Premier arrivé,47.1,44.2,7.5,42.2,0.0,2.6
+Règle fixe,74.8,60.8,22.6,17.4,0.0,0.4
+Agent DQN,72.8,63.4,15.3,20.1,0.0,0.4
